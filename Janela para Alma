@@ -1,0 +1,11 @@
+Titulo Janela para a Alma
+Objetivo: Elevação moral e intelectual através de pílulas diárias de conteúdos religiosos, espirituais, motivacionais, exemplos reais de alto superação.
+
+Pilares Técnicos: Banco de Dados (PostgreSQL/MySQL), Web Framework (Django ou Node.js) e Git.
+Marque a opção "Add a README file".
+Cole o texto do levantamento lá e clique em "Commit changes".
+3. Use Ferramentas de Gestão
+Para não esquecer o que fazer no futuro, você pode usar o Trello ou o próprio GitHub Projects para criar cartões com as tarefas:
+[ ] Modelar tabela de conteúdos.
+[ ] Pesquisar APIs de música (Spotify).
+[ ] Definir paleta de cores "Zen".
